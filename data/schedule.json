@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:58:48.206Z",
+ "generatedAt": "2026-12-04T10:38:00.770Z",
  "theaters": [
   {
    "id": "waseda",
@@ -7,7 +7,7 @@
    "area": "高田馬場",
    "url": "http://wasedashochiku.co.jp/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:03.455Z",
+   "fetchedAt": "2026-12-04T10:37:20.469Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -348,6 +348,237 @@
      "end": "21:30",
      "title": "ユースフル・ゴースト",
      "director": "ラッチャプーム・ブンバンチャーチョーク"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "10:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "12:10",
+     "title": "オークストリートの異変",
+     "director": "デヴィッド・ロバート・ミッチェル"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "12:10",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "16:55",
+     "end": "19:25",
+     "title": "ディスクロージャー・デイ",
+     "director": "スティーヴン・スピルバーグ"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "19:40",
+     "title": "E.T.",
+     "program": "ﾚｲﾄｼｮｰ",
+     "note": "21:35",
+     "director": "スティーヴン・スピルバーグ"
     }
    ]
   },
@@ -357,7 +588,7 @@
    "area": "池袋",
    "url": "https://www.shin-bungeiza.com/schedule",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:04.489Z",
+   "fetchedAt": "2026-12-04T10:37:21.380Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -1291,7 +1522,7 @@
    "area": "目黒",
    "url": "http://www.okura-movie.co.jp/meguro_cinema/now_showing.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:04.977Z",
+   "fetchedAt": "2026-12-04T10:37:22.020Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -1850,7 +2081,7 @@
    "area": "阿佐ヶ谷",
    "url": "http://www.laputa-jp.com/laputa/main/index.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:07.131Z",
+   "fetchedAt": "2026-12-04T10:37:23.881Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -3261,7 +3492,7 @@
    "area": "阿佐ヶ谷",
    "url": "https://www.morc-asagaya.com/schedule/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:07.670Z",
+   "fetchedAt": "2026-12-04T10:37:24.243Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -3652,6 +3883,71 @@
      "end": "19:57",
      "title": "愛の挨拶",
      "director": "岩松あきら"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "10:30",
+     "end": "12:01",
+     "title": "ジュディ・シル 贖罪のシンガーソングライター",
+     "note": "字幕",
+     "director": "ブライアン・リンドストローム、アンディ・ブラウン"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "11:00",
+     "end": "12:30",
+     "title": "劇場版 荒野に希望の灯をともす",
+     "director": "谷津賢二"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "12:30",
+     "end": "14:20",
+     "title": "ヒポクラテスの盲点",
+     "director": "大西隼"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "13:10",
+     "end": "15:40",
+     "title": "わたしの知らない子どもたち",
+     "director": "西川美和"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "15:00",
+     "end": "16:29",
+     "title": "ヒンド・ラジャブの声",
+     "note": "字幕",
+     "director": "カウテール・ベン・ハニア"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "16:20",
+     "title": "undo + PiCNiC 4Kリマスター",
+     "director": "岩井俊二"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "17:00",
+     "end": "18:45",
+     "title": "ドラマなふたり",
+     "note": "字幕",
+     "director": "クリストファー・ボルグリ"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "19:10",
+     "end": "21:38",
+     "title": "スワロウテイル",
+     "director": "岩井俊二"
+    },
+    {
+     "date": "2026-12-10",
+     "start": "19:30",
+     "end": "19:57",
+     "title": "愛の挨拶",
+     "director": "岩松あきら"
     }
    ]
   },
@@ -3661,7 +3957,7 @@
    "area": "渋谷",
    "url": "http://www.cinemavera.com/schedule.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:09.060Z",
+   "fetchedAt": "2026-12-04T10:37:25.384Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -4335,7 +4631,7 @@
    "area": "神保町",
    "url": "https://www.shogakukan.co.jp/jinbocho-theater/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:09.688Z",
+   "fetchedAt": "2026-12-04T10:37:25.904Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -4765,7 +5061,7 @@
    "area": "下高井戸",
    "url": "https://shimotakaidocinema.com/schedule/schedule.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:10.641Z",
+   "fetchedAt": "2026-12-04T10:37:27.089Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -5592,14 +5888,6 @@
     },
     {
      "date": "2026-12-28",
-     "start": "17:50",
-     "end": "19:50",
-     "title": "バックダンサーズ！🎥35mmフィルム上映",
-     "program": "年末特集2026☆DIVAで年忘れ！",
-     "director": "永山耕三"
-    },
-    {
-     "date": "2026-12-28",
      "start": "20:05",
      "end": "21:53",
      "title": "マドンナのスーザンを探して",
@@ -5639,14 +5927,6 @@
     },
     {
      "date": "2026-12-29",
-     "start": "17:50",
-     "end": "18:56",
-     "title": "友子の場合🎥35mmフィルム上映",
-     "program": "年末特集2026☆DIVAで年忘れ！",
-     "director": "本広克行"
-    },
-    {
-     "date": "2026-12-29",
      "start": "19:15",
      "end": "20:55",
      "title": "That'sカンニング! 史上最大の作戦?🎥35mmフィルム上映",
@@ -5670,14 +5950,6 @@
     },
     {
      "date": "2026-12-30",
-     "start": "17:50",
-     "end": "19:38",
-     "title": "マドンナのスーザンを探して",
-     "program": "年末特集2026☆DIVAで年忘れ！",
-     "director": "スーザン・シーデルマン"
-    },
-    {
-     "date": "2026-12-30",
      "start": "19:55",
      "end": "21:59",
      "title": "ラストソング🎥35mmフィルム上映",
@@ -5692,7 +5964,7 @@
    "area": "京橋",
    "url": "https://www.nfaj.go.jp/calendar/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:11.725Z",
+   "fetchedAt": "2026-12-04T10:37:28.154Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -5829,7 +6101,7 @@
    "area": "御茶ノ水",
    "url": "https://athenee.net/culturalcenter/schedule/schedule.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:13.273Z",
+   "fetchedAt": "2026-12-04T10:37:29.478Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -5891,7 +6163,7 @@
    "area": "飯田橋",
    "url": "https://culture.institutfrancais.jp/event?taxonomy=cinema&host=tokyo",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:16.295Z",
+   "fetchedAt": "2026-12-04T10:37:32.135Z",
    "screenings": [
     {
      "date": "2026-12-05",
@@ -5933,7 +6205,8 @@
    "name": "キネカ大森",
    "area": "大森",
    "url": "https://ttcg.jp/cineka_omori/",
-   "ok": true,
+   "ok": false,
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
    "fetchedAt": "2026-12-03T20:58:17.189Z",
    "screenings": [
     {
@@ -6720,7 +6993,7 @@
    "area": "神保町",
    "url": "https://cinemalice.theater/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:18.306Z",
+   "fetchedAt": "2026-12-04T10:37:32.987Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -7374,7 +7647,7 @@
    "area": "渋谷",
    "url": "http://www.eurospace.co.jp/schedule/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:19.570Z",
+   "fetchedAt": "2026-12-04T10:37:34.015Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -8002,7 +8275,7 @@
    "area": "渋谷",
    "url": "https://www.imageforum.co.jp/theatre/schedule/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:20.862Z",
+   "fetchedAt": "2026-12-04T10:37:35.419Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -8749,7 +9022,7 @@
    "area": "下北沢",
    "url": "https://k2-cinema.com/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:25.459Z",
+   "fetchedAt": "2026-12-04T10:37:39.221Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -9403,7 +9676,7 @@
    "area": "渋谷",
    "url": "https://www.bunkamura.co.jp/cinema_miyashita/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:28.971Z",
+   "fetchedAt": "2026-12-04T10:37:42.170Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -9598,7 +9871,7 @@
    "area": "菊川",
    "url": "https://stranger.jp/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:34.166Z",
+   "fetchedAt": "2026-12-04T10:37:46.495Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -9895,7 +10168,7 @@
    "area": "北千住",
    "url": "https://www.art-center.jp/tokyo/bluestudio/schedule.html",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:35.442Z",
+   "fetchedAt": "2026-12-04T10:37:47.632Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -10391,7 +10664,7 @@
    "area": "新宿",
    "url": "https://www.ks-cinema.com/schedule/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:41.545Z",
+   "fetchedAt": "2026-12-04T10:37:51.944Z",
    "screenings": [
     {
      "date": "2026-12-04",
@@ -10720,7 +10993,7 @@
    "area": "東中野",
    "url": "https://pole2.co.jp/",
    "ok": true,
-   "fetchedAt": "2026-12-03T20:58:48.189Z",
+   "fetchedAt": "2026-12-04T10:37:57.633Z",
    "screenings": [
     {
      "date": "2026-12-04",

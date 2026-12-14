@@ -11,9 +11,15 @@ export const waseda: Theater = {
     const out: Screening[] = [];
     $("table.top-schedule-area").each((_, tbl) => {
       const head = $(tbl).find("thead").text();
-      const ds = [...head.matchAll(/(\d{1,2})\/(\d{1,2})/g)].map((m) => ymd(+m[1], +m[2], today));
+      // 「12/12(土)･14(月)･16(水)」のように、2日目からは月が省略されることがある
+      let month = 0;
+      const ds: string[] = [];
+      for (const m of head.matchAll(/(?:(\d{1,2})\/)?(\d{1,2})\s*[(（][日月火水木金土]/g)) {
+        if (m[1]) month = +m[1];
+        if (month) ds.push(ymd(month, +m[2], today));
+      }
       if (!ds.length) return;
-      const dates = ds.length >= 2 ? dateRange(ds[0], ds[1]) : ds;
+      const dates = /[~～〜]/.test(head) && ds.length === 2 ? dateRange(ds[0], ds[1]) : ds;
       $(tbl)
         .find("tr.schedule-item")
         .each((_, tr) => {
